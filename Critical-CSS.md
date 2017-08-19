@@ -1,4 +1,6 @@
-`package.json`
+`npm i critical fancy-log chalk`
+
+Update `package.json`
 
 ```json
 {
@@ -105,7 +107,7 @@
 }
 ```
 
-`gulpfile.babel.js`
+Update `gulpfile.babel.js`
 
 ```js
 import gulp from 'gulp'
